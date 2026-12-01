@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Futures Trading Tournament — WhiteBIT</title>
+<meta name="description" content="Join the WhiteBIT Futures Trading Tournament: trade futures, increase your volume and win great prizes. 500 USDT prize pool, 30 winners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-state="logged_out">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-login" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 0 12 0V3H6z"/><path d="M6 5H3a3 3 0 0 0 3 5"/><path d="M18 5h3a3 3 0 0 1-3 5"/><path d="M12 15v3"/><path d="M8 21h8"/><path d="M9 18h6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/><path d="M16 3.5a4 4 0 0 1 0 7"/><path d="M22 21v-2a4 4 0 0 0-3-3.85"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></symbol>
+    <symbol id="i-arrow-top" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#overview">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="WhiteBIT — back to top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 5l4.5 14L12 8.5 16.5 19 21 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-word">WhiteBIT</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#prizes">Prizes</a>
+      <a href="#leaderboard">Leaderboard</a>
+      <a href="#how">How to participate</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="header-actions">
+      <span class="user-badge" id="userBadge" hidden>
+        <span class="user-avatar" aria-hidden="true">R</span>
+        <span class="user-name">romanenkos#8816</span>
+      </span>
+      <span class="joined-pill" id="joinedPill" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+        Joined
+      </span>
+      <button class="btn btn-primary btn-sm cta-main" id="headerCta" type="button" data-cta>Login</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero" aria-labelledby="heroTitle">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-strips" id="heroStrips"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-chart">
+      <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--accent-primary)" stop-opacity="0.16"/>
+            <stop offset="100%" stop-color="var(--accent-primary)" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path class="chart-fill" d="M0,300 C180,296 320,268 480,232 C640,196 760,168 920,140 C1080,116 1240,104 1440,96 L1440,320 L0,320 Z" fill="url(#chartFill)"/>
+        <path class="chart-line" id="chartLine" d="M0,300 C180,296 320,268 480,232 C640,196 760,168 920,140 C1080,116 1240,104 1440,96" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+  </div>
+
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <div class="promo-row">
+        <span class="promo-period">Promo period: <strong>23.10 — 10.11.2026</strong></span>
+        <div class="countdown" id="countdown" role="timer" aria-label="Time remaining until the promotion ends">
+          <span class="cd-unit"><span class="cd-num" id="cdD">00</span><span class="cd-label">Days</span></span>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <span class="cd-unit"><span class="cd-num" id="cdH">00</span><span class="cd-label">Hours</span></span>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <span class="cd-unit"><span class="cd-num" id="cdM">00</span><span class="cd-label">Min</span></span>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <span class="cd-unit"><span class="cd-num" id="cdS">00</span><span class="cd-label">Sec</span></span>
+        </div>
+      </div>
+
+      <h1 class="hero-title" id="heroTitle">Your futures tournament on WhiteBIT</h1>
+      <p class="hero-subtitle">Join our trading tournament: trade futures, increase your volume and win great prizes!</p>
+
+      <div class="hero-cta-row">
+        <button class="btn btn-primary btn-lg cta-main" id="heroCta" type="button" data-cta>Login</button>
+        <span class="cta-note" id="ctaNote" hidden>Trades made before joining do not count.</span>
+      </div>
+
+      <ul class="hero-facts" aria-label="Tournament key facts">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>1,000 USDT minimum volume</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>30 winners</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg>500 USDT prize pool</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" id="heroVisual" aria-hidden="true">
+      <div class="prize-cluster" id="prizeCluster">
+        <div class="pc-item pc-vip" data-depth="26">
+          <div class="vip-module">
+            <div class="vip-layer l1"></div>
+            <div class="vip-layer l2"></div>
+            <div class="vip-layer l3"><span>VIP</span></div>
+          </div>
+          <span class="pc-caption">VIP level 2</span>
+        </div>
+        <div class="pc-item pc-prism" data-depth="38">
+          <div class="chart-prism">
+            <svg viewBox="0 0 96 96" fill="none">
+              <path d="M48 8 88 76 8 76Z" stroke="var(--border-strong)" fill="var(--surface-glass)"/>
+              <path d="M24 62l14-14 10 8 18-24" stroke="var(--accent-primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="pc-caption">TradingView</span>
+        </div>
+        <div class="pc-item pc-trophy" data-depth="12">
+          <svg class="trophy-svg" viewBox="0 0 260 320" fill="none">
+            <defs>
+              <linearGradient id="glassGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+              </linearGradient>
+              <linearGradient id="coinGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="var(--accent-primary)"/>
+                <stop offset="100%" stop-color="var(--accent-deep)"/>
+              </linearGradient>
+              <linearGradient id="metalGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3a4a46"/>
+                <stop offset="100%" stop-color="#141c1a"/>
+              </linearGradient>
+              <radialGradient id="cupGlow" cx="50%" cy="45%" r="55%">
+                <stop offset="0%" stop-color="var(--accent-primary)" stop-opacity="0.35"/>
+                <stop offset="100%" stop-color="var(--accent-primary)" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <ellipse cx="130" cy="150" rx="120" ry="130" fill="url(#cupGlow)"/>
+            <path class="arc" d="M42 120 l16 10 -12 12 20 8" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path class="arc arc-2" d="M216 96 l-18 6 10 14 -16 10" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path class="arc arc-3" d="M196 178 l-14 -4 6 -12" stroke="var(--accent-primary)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M66 40 h128 v96 a64 64 0 0 1 -128 0 Z" fill="url(#glassGrad)" stroke="var(--border-strong)" stroke-width="1.5"/>
+            <path d="M74 48 h112 v88 a56 56 0 0 1 -112 0 Z" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+            <circle cx="112" cy="120" r="26" fill="url(#coinGrad)"/>
+            <circle cx="112" cy="120" r="26" fill="none" stroke="#0b120f" stroke-opacity="0.4"/>
+            <path d="M104 108 h16 M104 132 h16 M112 108 v24" stroke="#07130d" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="160" cy="140" r="19" fill="url(#coinGrad)" opacity="0.92"/>
+            <path d="M154 132 h12 M154 148 h12 M160 132 v16" stroke="#07130d" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="146" cy="94" r="14" fill="url(#coinGrad)" opacity="0.85"/>
+            <path d="M141 89 h10 M141 99 h10 M146 89 v10" stroke="#07130d" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M118 200 h24 l6 34 h-36 Z" fill="url(#metalGrad)" stroke="var(--border-strong)"/>
+            <path d="M92 234 h76 l10 22 H82 Z" fill="url(#metalGrad)" stroke="var(--border-strong)"/>
+            <rect x="70" y="256" width="120" height="18" rx="5" fill="url(#metalGrad)" stroke="var(--border-strong)"/>
+            <ellipse cx="130" cy="292" rx="86" ry="9" fill="var(--accent-primary)" opacity="0.12"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="telemetry-card" id="telemetryCard" hidden>
+        <span class="tele-rank">#24 <svg class="icon tri-up" aria-hidden="true"><use href="#i-arrow-top"/></svg>3</span>
+        <span class="tele-name">romanenkos#8816</span>
+        <span class="tele-vol">8,420.50 USDT</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OVERVIEW BENTO ============ -->
+<section class="section" id="overview" aria-labelledby="overviewTitle">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Futures Trading Giveaway</span>
+      <h2 class="section-title" id="overviewTitle">Join our trading tournament: trade futures, increase your volume and grab great prizes!</h2>
+    </div>
+
+    <div class="bento reveal">
+      <article class="bento-card accent-card crosshair">
+        <div class="usdt-capsule" aria-hidden="true">
+          <div class="capsule-core">
+            <span class="capsule-symbol">&#8366;</span>
+            <span class="capsule-charge"></span>
+          </div>
+          <div class="capsule-ring"></div>
+        </div>
+        <span class="bento-label">Prize pool</span>
+        <p class="bento-value"><span class="count" data-count-to="500" data-decimals="0">0</span> USDT</p>
+      </article>
+
+      <article class="bento-card crosshair">
+        <div class="winners-matrix" aria-hidden="true" id="winnersMatrix"></div>
+        <span class="bento-label">Winners</span>
+        <p class="bento-value"><span class="count" data-count-to="30" data-decimals="0">0</span> people</p>
+      </article>
+
+      <article class="bento-card crosshair">
+        <div class="vip-visual" aria-hidden="true">
+          <div class="vip-bar"><span></span></div>
+          <div class="vip-bar"><span></span></div>
+          <div class="vip-bar active"><span></span></div>
+        </div>
+        <span class="bento-label">VIP statuses</span>
+        <p class="bento-value"><span class="count" data-count-to="5" data-decimals="0">0</span> VIP statuses <span class="bento-sub">(+2 levels if you are already a VIP)</span></p>
+      </article>
+
+      <article class="bento-card crosshair">
+        <div class="sparkline" aria-hidden="true">
+          <svg viewBox="0 0 220 72" preserveAspectRatio="none">
+            <path d="M0,60 C24,56 36,44 56,44 C80,44 88,22 112,24 C136,26 148,38 168,30 C188,22 200,12 220,8" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round"/>
+            <path d="M0,60 C24,56 36,44 56,44 C80,44 88,22 112,24 C136,26 148,38 168,30 C188,22 200,12 220,8 L220,72 L0,72 Z" fill="var(--accent-primary)" opacity="0.08"/>
+          </svg>
+        </div>
+        <span class="bento-label">TradingView</span>
+        <p class="bento-value"><span class="count" data-count-to="10" data-decimals="0">0</span> TradingView subscriptions <span class="bento-sub">1 month each</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRIZE DISTRIBUTION ============ -->
+<section class="section" id="prizes" aria-labelledby="prizesTitle">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title" id="prizesTitle">Trade futures — increase your volume — win rewards</h2>
+      <p class="section-subtitle">Winners are determined by their trading volume. Prizes are awarded by place in the standings.</p>
+    </div>
+
+    <ol class="prize-ladder reveal" id="prizeLadder">
+      <li class="tier" data-tier="1" data-metal="gold">
+        <span class="tier-place">1</span>
+        <div class="tier-track" aria-hidden="true"><span class="tier-fill" style="--w:100%"></span></div>
+        <span class="tier-prize">200 USDT</span>
+      </li>
+      <li class="tier" data-tier="2" data-metal="silver">
+        <span class="tier-place">2</span>
+        <div class="tier-track" aria-hidden="true"><span class="tier-fill" style="--w:72%"></span></div>
+        <span class="tier-prize">100 USDT</span>
+      </li>
+      <li class="tier" data-tier="3" data-metal="bronze">
+        <span class="tier-place">3</span>
+        <div class="tier-track" aria-hidden="true"><span class="tier-fill" style="--w:58%"></span></div>
+        <span class="tier-prize">50 USDT</span>
+      </li>
+      <li class="tier" data-tier="4-5">
+        <span class="tier-place">4–5</span>
+        <div class="tier-track" aria-hidden="true"><span class="tier-fill" style="--w:40%"></span></div>
+        <span class="tier-prize">25 USDT each</span>
+      </li>
+      <li class="tier" data-tier="6-15">
+        <span class="tier-place">6–15</span>
+        <div class="tier-track" aria-hidden="true"><span class="tier-fill" style="--w:26%"></span></div>
+        <span class="tier-prize">10 USDT each</span>
+      </li>
+      <li class="tier" data-tier="16-20">
+        <span class="tier-place">16–20</span>
+        <div class="tier-track" aria-hidden="true"><span class="tier-fill" style="--w:18%"></span></div>
+        <span class="tier-prize">VIP level 2</span>
+      </li>
+      <li class="tier" data-tier="21-30">
+        <span class="tier-place">21–30</span>
+        <div class="tier-track" aria-hidden="true"><span class="tier-fill" style="--w:12%"></span></div>
+        <span class="tier-prize">TradingView subscription</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ LEADERBOARD ============ -->
+<section class="section" id="leaderboard" aria-labelledby="lbTitle">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title" id="lbTitle">Leaderboard</h2>
+      <p class="section-subtitle">Check your result and follow other participants&rsquo; progress during the promotion.</p>
+    </div>
+
+    <div class="podium-wrap reveal">
+      <div class="podium" role="list" aria-label="Top three participants">
+        <div class="podium-step p2" role="listitem" style="--d:0ms">
+          <span class="podium-place">2</span>
+          <span class="podium-name">nextlash#5206</span>
+          <span class="podium-vol">536,035.81 USDT</span>
+          <span class="podium-prize">Prize: 100 USDT</span>
+        </div>
+        <div class="podium-step p1" role="listitem" style="--d:120ms">
+          <span class="podium-crown" aria-hidden="true"><svg class="icon"><use href="#i-trophy"/></svg></span>
+          <span class="podium-place">1</span>
+          <span class="podium-name">sparktaker#7173</span>
+          <span class="podium-vol">888,888.00 USDT</span>
+          <span class="podium-prize">Prize: 200 USDT</span>
+        </div>
+        <div class="podium-step p3" role="listitem" style="--d:240ms">
+          <span class="podium-place">3</span>
+          <span class="podium-name">ShadowRift#7271</span>
+          <span class="podium-vol">376,572.57 USDT</span>
+          <span class="podium-prize">Prize: 50 USDT</span>
+        </div>
+      </div>
+      <div class="podium-track" aria-hidden="true"><span class="track-line"></span></div>
+    </div>
+
+    <article class="personal-card reveal" id="personalCard" aria-live="polite">
+      <div class="pc-head">
+        <span class="user-avatar lg" aria-hidden="true">R</span>
+        <div class="pc-id">
+          <span class="pc-nickname" id="pcNickname">Your spot could be here</span>
+          <span class="pc-hint" id="pcHint">Log in to claim your place in the standings</span>
+        </div>
+      </div>
+      <div class="pc-stats" id="pcStats">
+        <div class="pc-stat">
+          <span class="pc-stat-label">Rank</span>
+          <span class="pc-stat-value" id="pcRank">—</span>
+        </div>
+        <div class="pc-stat">
+          <span class="pc-stat-label">Volume</span>
+          <span class="pc-stat-value" id="pcVolume">—</span>
+        </div>
+        <div class="pc-stat pc-stat-wide">
+          <span class="pc-stat-label">Minimum volume progress</span>
+          <div class="progress-wrap">
+            <div class="progress" id="pcProgress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progress toward the 1,000 USDT minimum volume">
+              <span class="progress-fill" id="pcProgressFill"></span>
+            </div>
+            <span class="progress-caption" id="pcProgressCaption">Join the tournament to start counting volume</span>
+          </div>
+        </div>
+      </div>
+      <div class="pc-action">
+        <button class="btn btn-primary cta-main" id="pcCta" type="button" data-cta>Login</button>
+      </div>
+    </article>
+
+    <div class="table-card reveal">
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Tournament standings table">
+        <table class="standings">
+          <thead>
+            <tr>
+              <th scope="col">Rank</th>
+              <th scope="col">Nickname</th>
+              <th scope="col" class="num">Trading volume (USDT)</th>
+            </tr>
+          </thead>
+          <tbody id="standingsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW TO PARTICIPATE ============ -->
+<section class="section" id="how" aria-labelledby="howTitle">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title" id="howTitle">How to participate</h2>
+    </div>
+
+    <ol class="steps reveal" id="steps">
+      <li class="step" data-step="1">
+        <span class="step-marker"><svg class="icon step-check" aria-hidden="true"><use href="#i-check"/></svg><span class="step-num">1</span></span>
+        <h3 class="step-title">Registration</h3>
+        <p class="step-text">Sign up on WhiteBIT if you do not have an account yet.</p>
+        <button class="btn btn-ghost btn-sm step-cta" type="button" data-cta>Join</button>
+      </li>
+      <li class="step" data-step="2">
+        <span class="step-marker"><svg class="icon step-check" aria-hidden="true"><use href="#i-check"/></svg><span class="step-num">2</span></span>
+        <h3 class="step-title">Verification</h3>
+        <p class="step-text">Complete identity verification (KYC).</p>
+      </li>
+      <li class="step" data-step="3">
+        <span class="step-marker"><svg class="icon step-check" aria-hidden="true"><use href="#i-check"/></svg><span class="step-num">3</span></span>
+        <h3 class="step-title">Join</h3>
+        <p class="step-text">Click the CTA button on this page and join the tournament.</p>
+        <button class="btn btn-primary btn-sm step-cta" type="button" data-cta>Join</button>
+      </li>
+      <li class="step" data-step="4">
+        <span class="step-marker"><svg class="icon step-check" aria-hidden="true"><use href="#i-check"/></svg><span class="step-num">4</span></span>
+        <h3 class="step-title">Trade</h3>
+        <p class="step-text">Trade futures during the promotion. Trading volume must be at least 1000 USDT.</p>
+      </li>
+    </ol>
+    <div class="steps-rail" aria-hidden="true"><span class="rail-fill" id="railFill"></span></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq" aria-labelledby="faqTitle">
+  <div class="container container-narrow">
+    <div class="section-head">
+      <h2 class="section-title" id="faqTitle">FAQ</h2>
+    </div>
+
+    <div class="accordion" id="accordion"></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="brand" href="#top" aria-label="WhiteBIT — back to top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 5l4.5 14L12 8.5 16.5 19 21 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-word">WhiteBIT</span>
+    </a>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#overview">Overview</a>
+      <a href="#prizes">Prizes</a>
+      <a href="#leaderboard">Leaderboard</a>
+      <a href="#how">How to participate</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="footer-meta">
+      <span>&copy; 2026 WhiteBIT</span>
+      <button class="btn btn-ghost btn-sm" id="backTop" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-top"/></svg>
+        Back to top
+      </button>
+    </div>
+  </div>
+</footer>
+
+<!-- State preview pill bar -->
+<div class="state-preview" role="group" aria-label="State preview: switch between user states">
+  <span class="sp-label" aria-hidden="true">State preview</span>
+  <div class="sp-pills">
+    <button class="sp-pill" type="button" data-state-btn="logged_out" aria-pressed="false">Not logged in</button>
+    <button class="sp-pill" type="button" data-state-btn="logged_in" aria-pressed="false">Logged in</button>
+    <button class="sp-pill" type="button" data-state-btn="joined" aria-pressed="false">Joined</button>
+  </div>
+</div>
+
+<!-- Login modal -->
+<div class="modal-backdrop" id="loginModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <button class="modal-close" type="button" id="loginClose" aria-label="Close login dialog">
+      <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+    </button>
+    <span class="brand-mark lg" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M3 5l4.5 14L12 8.5 16.5 19 21 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+    <h2 class="modal-title" id="loginTitle">Log in to WhiteBIT</h2>
+    <p class="modal-sub">Log in to join the Futures Trading Tournament.</p>
+    <form id="loginForm" novalidate>
+      <div class="field">
+        <label for="loginNick">Email or nickname</label>
+        <input id="loginNick" name="nickname" type="text" value="romanenkos#8816" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="loginPass">Password</label>
+        <input id="loginPass" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+      </div>
+      <p class="modal-note">Demo environment &mdash; credentials are prefilled.</p>
+      <button class="btn btn-primary btn-lg btn-block" type="submit">
+        <svg class="icon" aria-hidden="true"><use href="#i-login"/></svg>
+        Log in
+      </button>
+    </form>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
